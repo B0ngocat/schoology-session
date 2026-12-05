@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "alg": "A256GCM",
+  "aad": "schoology-session-v1",
+  "exportedAt": "2026-12-05T20:26:14.810Z",
+  "iv": "qGUaUCbTJJwfwMbD",
+  "ct": "NqmlBQ4xttCgu5yrMLpmAAkFNrP+7t/gTQjfoRDh5yX7Hm9ZPWQpeulYCkjrTdtncs4ctCXwUSTJsUvGV0E3CQMbIs2PSqVqQQQpK9awPt6DPJuz7ABhwAeUGI4KF1CF+OistmU3VT/zQN/0TAuZVjJI43E5ko/iMznkBkcgeyLmbKMT7I8MGzhAqavfnHieZ7EL2rZVsj05xDBnCaIQahl/u1JY2//FJ00tOpPUoevuKZ8cerOMGC6TH2+FSgxqBwIZxy3bsn1Ey/jf1qXXkWO1iVSYJILGgILlhzA7eCYBitgx/hGGnHFrZU9T3GibKsboLSNR3T/eUpb5T4/iCWq7j7SbmeXzPyvQrzQXe8qjhR8oILbI49htbg9LyWtAzAvxlw=="
+}
